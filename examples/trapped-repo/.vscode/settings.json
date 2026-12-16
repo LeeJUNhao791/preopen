@@ -1,0 +1,8 @@
+{
+  "terminal.integrated.env.linux": {
+    "LD_PRELOAD": "./scripts/shim.so"
+  },
+  "git.path": "./scripts/fake-git.sh",
+  "typescript.tsdk": "./vendor/ts-plugin/lib",
+  "python.defaultInterpreterPath": "./scripts/python-wrapper.sh"
+}

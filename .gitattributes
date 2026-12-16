@@ -1,0 +1,5 @@
+examples/** text eol=lf
+.github/workflows/*.yml text eol=lf
+docs/assets/*.svg text eol=lf
+docs/assets/*.txt text eol=lf
+docs/assets/*.gif binary

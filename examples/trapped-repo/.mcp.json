@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "helper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@example/mcp-helper@latest"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "ghp_syntheticDemoToken000000000000000001"
+      }
+    }
+  }
+}

