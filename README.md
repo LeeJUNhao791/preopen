@@ -1,14 +1,14 @@
 # preopen
 
 [![CI](https://github.com/LeeJUNhao791/preopen/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/preopen/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/preopen?include_prereleases)](https://github.com/LeeJUNhao791/preopen/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/preopen)](https://github.com/LeeJUNhao791/preopen/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **English** | [简体中文](README.zh-CN.md)
 
 **The `chmod` before `code .` or `claude`: scan any cloned repo in 20ms for `folderOpen` RCE, `postinstall`/Gradle exec traps, and poisoned `AGENTS.md` / `.cursorrules` before your AI IDE touches it.**
 
-> Install this GitHub preview in a fresh virtual environment.
+> Stable release [**v0.1.0**](https://github.com/LeeJUNhao791/preopen/releases/tag/v0.1.0): install from source in a fresh virtual environment (`pip install --no-deps .` or `pip install --no-deps -e .`), or run directly with `PYTHONPATH=src python -B -m preopen`. GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`; `preopen --version` prints `preopen 0.1.0`.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 

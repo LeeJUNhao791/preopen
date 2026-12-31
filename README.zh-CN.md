@@ -1,14 +1,14 @@
 # preopen
 
 [![CI](https://github.com/LeeJUNhao791/preopen/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/preopen/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/preopen?include_prereleases)](https://github.com/LeeJUNhao791/preopen/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/preopen)](https://github.com/LeeJUNhao791/preopen/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
 **运行 `code .` 或 `claude` 之前的 `chmod`：20ms 离线扫描任意克隆仓库中的 `folderOpen` RCE、`postinstall`/Gradle 执行陷阱与投毒 `AGENTS.md` / `.cursorrules`，在 AI IDE 触碰项目前先拦截。**
 
-> 请在全新虚拟环境中安装此 GitHub 预览版。
+> 稳定版 [**v0.1.0**](https://github.com/LeeJUNhao791/preopen/releases/tag/v0.1.0)：可在全新虚拟环境中从源码安装（`pip install --no-deps .` 或 `pip install --no-deps -e .`），或通过 `PYTHONPATH=src python -B -m preopen` 直接运行。GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致；`preopen --version` 输出 `preopen 0.1.0`。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 100% 离线确定性内核 &middot; 跨平台（Linux / macOS / Windows）*
 

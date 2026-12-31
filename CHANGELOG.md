@@ -2,6 +2,14 @@
 
 All notable changes to `preopen` are documented in this file.
 
+## [v0.1.0] - 2026-12-31
+
+### Added
+- Added GitHub Actions PyPI and TestPyPI OIDC Trusted Publishing workflow (`.github/workflows/publish-pypi.yml`) with distribution checks and fresh-venv wheel CLI smoke testing.
+
+### Changed
+- Promoted `preopen` from preview (`v0.1.0-preview.1` / `0.1.0rc1`) to stable release `v0.1.0` (`0.1.0`), unifying package, CLI, scan report, and quarantine command version metadata.
+
 ## [v0.1.0-preview.1] - 2026-12-16
 
 ### Added
